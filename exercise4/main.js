@@ -9,5 +9,5 @@ console.log(add(9,8))
 const sum = function (a,b){
     return a+b
 }
-console.log(add(5,4))
-console.log(add(6,9))
+console.log(sum(5,4))
+console.log(sum(6,9))
